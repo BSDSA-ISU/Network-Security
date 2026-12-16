@@ -12,8 +12,8 @@
 
 ## Tools we need
 
-- Virtual Box
-- packettracer
+- [Virtual Box](https://www.virtualbox.org/)
+- [packettracer](https://www.netacad.com/packet-tracer-download)
 
 ## Notes
 
